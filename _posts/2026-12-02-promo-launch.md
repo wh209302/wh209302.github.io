@@ -52,6 +52,8 @@ summary: 홍보를 맡겼더니 규칙표부터 가져온 Claude와 함께, 실�
 
 ▶ [https://rpgbook.page](https://rpgbook.page/?from=blog-launch)
 
+소리가 있는 영상은 유튜브에 올렸습니다. [가로 예고편](https://youtu.be/eyIqx5zyGZs) · [쇼츠: 트롤 밀어내기](https://youtube.com/shorts/k0QPfCp_k0k)
+
 1인 개발입니다. 코드와 글은 AI(Claude)와 함께 썼고, 캐릭터·괴물 그림 일부와 배경음악·효과음 일부는 생성형 AI로 후보를 만든 뒤 제가 고르고 다듬었습니다. 배경·소품·화면 그림 대부분은 코드로 그렸습니다. 게임 속 이야기는 미리 써 둔 글이고, 플레이 중에 AI가 새로 만들지 않습니다.
 
 ## 세 줄 요약

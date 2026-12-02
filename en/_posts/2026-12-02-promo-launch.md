@@ -52,6 +52,8 @@ It's free: no ads, no payments, no install, no sign-up. It opens right in the br
 
 ▶ [https://rpgbook.page](https://rpgbook.page/?from=blog-launch-en)
 
+The versions with sound are on YouTube: [horizontal trailer](https://youtu.be/eyIqx5zyGZs) · [Short: shoving the troll](https://youtube.com/shorts/k0QPfCp_k0k) (Korean captions).
+
 Solo project. I wrote the code and text together with an AI assistant (Claude). Some character/monster sprites and some music/SFX were drafted with generative AI, then picked and edited by hand. Most backgrounds, props and UI are drawn in code. All stories are pre-written; no AI generates text while you play.
 
 ## Three-line summary
