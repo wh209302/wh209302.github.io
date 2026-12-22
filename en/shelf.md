@@ -178,11 +178,11 @@ Image models have goldfish memory between frames—generate poses one at a time 
 ### [NeDO](https://github.com/zhojyu/nedo)
 
 - **What:** Research code that uses AI to quickly work out how cloth folds and swings on a moving body. The examples go as far as breakdancing in several layers of clothing, and results export to a Blender scene.
-- **Where it fits:** 3D footage with layered outfits in fast motion. You bring your own garment meshes.
-- **License:** The code is Apache-2.0. The catch is the bundled trained file: it was trained on the SMPL body, which is for non-commercial research, and SMPL's license also rules out training neural networks for commercial use. For a game you plan to sell, staying away looks safer.
+- **Where it fits:** Fold and hem reference for drawing illustrations, or 3D footage with layered outfits in fast motion. You bring your own garment meshes.
+- **License:** The code is Apache-2.0. The catch is the bundled trained file: it was trained on the SMPL body, which is for non-commercial research, and SMPL's license also rules out training neural networks for commercial use. So the plan is to use the results only as something to look at while drawing, not to drop the simulated clothes into a game I sell.
 - **Specs:** NVIDIA GPU required. The authors tested on Linux.
 - **Status:** Looked at (2026-12-22)
-- **Verdict:** For a single skirt, Blender's built-in cloth was plenty. I put one on GNM Body and had it walk: 69 frames in 28 seconds with no GPU. Shrunk to 32 pixels, only the flare of the skirt survives and the folds become specks. Worth reopening if a trained file cleared for commercial use appears.
+- **Verdict:** Worth using if you only want to see where the folds land and then draw your own, rather than ship the garment itself. Light clothing starts in Blender: for a single skirt, Blender's built-in cloth was plenty. I put one on GNM Body and had it walk: 69 frames in 28 seconds with no GPU. Shrunk to 32 pixels, only the flare of the skirt survives and the folds become specks. NeDO gets its turn when I need layered outfits or wilder motion.
 
 ## Backgrounds and depth
 
