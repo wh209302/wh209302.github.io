@@ -166,6 +166,24 @@ Image models have goldfish memory between frames—generate poses one at a time 
 - **Status:** Looked at (2026-11-23)
 - **Verdict:** Notebook RPG is 2D, so no job for it yet—but if I ever build a 3D game, this is candidate #1 for mass-producing props. With 12GB VRAM on my PC, 1024 is the sensible starting rung.
 
+### [GNM Body](https://google.github.io/GNM/body/)
+
+- **What:** Google's open 3D model of the human body. Change the numbers and bone lengths, build, face, expression and pose all follow, right down to the finger joints. The preview came out on 2026-12-21; the correction that tidies up strongly bent joints isn't in it yet.
+- **Where it fits:** A pose mannequin to set up before drawing an illustration, a depth map to hand to an image AI, or the base body for a humanoid enemy rendered from 3D. No hair, clothes or skin textures included.
+- **License:** Apache-2.0 for both code and model file (commercial use OK).
+- **Specs:** 79MB model file, runs without a GPU. You drive it from Python and export an OBJ for Blender.
+- **Status:** Tested (2026-12-22, reshaped to 6 and 2 heads tall and rendered at game size)
+- **Verdict:** Pass as a 6-heads-tall pose mannequin, fail for 2-heads-tall pixel characters. There's no head-size control, so I had to enlarge the head separately, and a realistic face on a giant head is a little terrifying. At 32 pixels the face and hands turn to mush. The controls are numbered rather than named, so if you'd rather push sliders on screen, the Blender extension [MPFB](https://extensions.blender.org/add-ons/mpfb/), which adds clothes and a rig too, looks friendlier (I've only read up on MPFB so far).
+
+### [NeDO](https://github.com/zhojyu/nedo)
+
+- **What:** Research code that uses AI to quickly work out how cloth folds and swings on a moving body. The examples go as far as breakdancing in several layers of clothing, and results export to a Blender scene.
+- **Where it fits:** 3D footage with layered outfits in fast motion. You bring your own garment meshes.
+- **License:** The code is Apache-2.0. The catch is the bundled trained file: it was trained on the SMPL body, which is for non-commercial research, and SMPL's license also rules out training neural networks for commercial use. For a game you plan to sell, staying away looks safer.
+- **Specs:** NVIDIA GPU required. The authors tested on Linux.
+- **Status:** Looked at (2026-12-22)
+- **Verdict:** For a single skirt, Blender's built-in cloth was plenty. I put one on GNM Body and had it walk: 69 frames in 28 seconds with no GPU. Shrunk to 32 pixels, only the flare of the skirt survives and the folds become specks. Worth reopening if a trained file cleared for commercial use appears.
+
 ## Backgrounds and depth
 
 ### 3D blockout + AI paintover for 2D backgrounds with depth ([HD-2D](https://en.wikipedia.org/wiki/HD-2D), [Midjourney→Blender 2.5D test](https://hitmarker.net/news/utilizing-midjourney-generated-ai-artworks-to-create-a-2-5d-location-for-an-adventure-game-522580))
