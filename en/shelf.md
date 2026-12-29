@@ -355,3 +355,12 @@ Image models have goldfish memory between frames—generate poses one at a time 
 - **Specs:** Any WebGL browser. Rendering small actually makes it lighter on phones.
 - **Status:** Looked at (2026-11-26)
 - **Verdict:** The usual snag is pixels shimmering when the camera moves, so build in camera snapping to whole pixels from day one. A few rotating objects? Sprite stacking. Light, shadow and weather too? This. The same post's "hit a hydrant, it makes ice, and your own car slips too"—player and enemies sharing one rulebook—is worth stealing as well.
+
+### Having a chat AI place every pixel ([original post](https://gall.dcinside.com/mgallery/board/view/?id=game_dev&no=244470), Korean; [a walking game made this way](https://monitari.itch.io/moonhop))
+
+- **What:** Instead of asking an image model for pixel art, you let a chat AI like Claude write code that places the pixels. Limbs hang off a skeleton with fixed bone lengths, while faces and shoes are small parts typed out as letter grids. The key is a set of tools that measure where things landed and hand the numbers back, so the AI isn't eyeballing its own drawing.
+- **Where it fits:** Small characters in side-view platformers and walking games, especially when there are lots of motions but the face has to stay the same person. For games seen from many directions, each direction needs its own layering order and its own head.
+- **License:** The game's code and art carry no license, and the original poster's tools aren't public. Learn the method; don't lift the files.
+- **Specs:** No graphics card, no image model. Just chat AI usage and patience.
+- **Status:** Looked at (2026-12-29, including the comments and the [devlog](https://monitari.itch.io/moonhop/devlog/1908636/my-rabbits-face-kept-falling-off))
+- **Verdict:** Never rotate the face. At ten pixels wide, even a slight tilt scatters the eyes. The easiest trick to borrow is painting the far arm and leg one shade darker: that's when you can finally tell left foot from right in a side-view run.
